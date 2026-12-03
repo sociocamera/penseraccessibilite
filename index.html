@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Annonce officielle : Penser l'accessibilité déménage et est désormais accessible sur https://inclusionsociale.com.">
+  <title>Penser l'accessibilité — Nouvelle adresse sur inclusionsociale.com</title>
+  
+  <!-- Chargement de Tailwind CSS pour un design épuré, moderne et responsive -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Chargement de la police Inter pour une lisibilité optimale -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Configuration Tailwind personnalisée -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-blue-700 selection:text-white">
+
+  <!-- Lien d'évitement (Skip link) pour la navigation clavier et les lecteurs d'écran -->
+  <a href="#contenu-principal" 
+     class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-5 focus:py-3 focus:bg-blue-800 focus:text-white focus:font-semibold focus:rounded-xl focus:shadow-lg focus:outline-none focus:ring-4 focus:ring-blue-400">
+    Aller directement au contenu principal
+  </a>
+
+  <!-- En-tête sémantique -->
+  <header class="w-full border-b border-slate-200 bg-white/90 backdrop-blur-sm">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <!-- Icône décorative d'accessibilité universelle (masquée aux lecteurs d'écran) -->
+        <div class="w-10 h-10 rounded-xl bg-blue-700 text-white flex items-center justify-center shadow-sm" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="5" r="1.5"/>
+            <path d="m5 8 7 2 7-2"/>
+            <path d="M12 10v5"/>
+            <path d="m9 21 3-6 3 6"/>
+          </svg>
+        </div>
+        <span class="font-bold text-lg sm:text-xl tracking-tight text-slate-950">
+          Penser l'accessibilité
+        </span>
+      </div>
+
+      <!-- Badge d'état accessible -->
+      <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs sm:text-sm font-semibold bg-emerald-50 text-emerald-900 border border-emerald-300">
+        <span class="w-2 h-2 rounded-full bg-emerald-600" aria-hidden="true"></span>
+        Nouvelle adresse
+      </span>
+    </div>
+  </header>
+
+  <!-- Contenu principal -->
+  <main id="contenu-principal" tabindex="-1" class="flex-grow flex items-center justify-center px-4 sm:px-6 py-12 sm:py-16 focus:outline-none">
+    <article class="w-full max-w-2xl bg-white rounded-3xl shadow-sm border border-slate-200 p-6 sm:p-10 md:p-12">
+      
+      <!-- Surtitre informatif -->
+      <p class="text-sm font-bold uppercase tracking-wider text-blue-700 mb-3">
+        Information importante
+      </p>
+
+      <!-- Titre principal de la page (H1 unique) -->
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-950 tracking-tight leading-tight mb-6">
+        Penser l'accessibilité évolue et change d'adresse
+      </h1>
+
+      <!-- Message principal clair et structuré -->
+      <div class="space-y-4 text-base sm:text-lg text-slate-800 leading-relaxed mb-8">
+        <p>
+          Afin de poursuivre notre engagement pour un numérique plus inclusif et accessible à toutes et à tous, notre espace s'agrandit et rejoint une nouvelle plateforme dédiée.
+        </p>
+        <p class="font-medium text-slate-950">
+          Le site est désormais accessible à l'adresse suivante :
+        </p>
+      </div>
+
+      <!-- Zone d'action principale : Lien cliquable mis en valeur avec contraste élevé et focus visible -->
+      <div class="bg-slate-50 border-2 border-slate-200 rounded-2xl p-5 sm:p-6 mb-8 flex flex-col gap-4">
+        <a href="https://inclusionsociale.com" 
+           class="group w-full inline-flex items-center justify-center gap-3 px-6 py-4 rounded-xl bg-blue-700 hover:bg-blue-800 active:bg-blue-900 text-white font-bold text-base sm:text-lg shadow-sm transition-colors duration-150 focus:outline-none focus:ring-4 focus:ring-blue-400 focus:ring-offset-2 focus:ring-offset-slate-50">
+          <span>Accéder à inclusionsociale.com</span>
+          <!-- Icône de flèche (décorative) -->
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 transition-transform duration-150 group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14"/>
+            <path d="m12 5 7 7-7 7"/>
+          </svg>
+        </a>
+
+        <!-- Affichage explicite de l'URL complète + bouton de copie accessible -->
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-3 pt-2 border-t border-slate-200/80">
+          <div class="text-sm text-slate-700">
+            <span class="sr-only">Adresse directe du site : </span>
+            <a href="https://inclusionsociale.com" 
+               class="font-semibold text-blue-800 underline decoration-2 underline-offset-4 hover:text-blue-950 focus:outline-none focus:ring-2 focus:ring-blue-600 focus:rounded px-1">
+              https://inclusionsociale.com
+            </a>
+          </div>
+
+          <button type="button" 
+                  id="btn-copier"
+                  class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg bg-white hover:bg-slate-100 text-slate-800 font-medium text-sm border border-slate-300 transition-colors focus:outline-none focus:ring-2 focus:ring-blue-600 focus:ring-offset-2">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-slate-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/>
+              <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+            </svg>
+            <span>Copier le lien</span>
+          </button>
+        </div>
+
+        <!-- Zone de retour d'état dynamique annoncée aux lecteurs d'écran (aria-live) -->
+        <div id="statut-copie" role="status" aria-live="polite" class="text-sm font-medium text-emerald-800 min-h-[1.25rem] text-center sm:text-right"></div>
+      </div>
+
+      <!-- Note d'accompagnement -->
+      <aside aria-label="Conseil de navigation" class="flex items-start gap-3 text-sm text-slate-700 bg-blue-50/70 border border-blue-200 rounded-xl p-4">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-blue-700 shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/>
+          <path d="M12 16v-4"/>
+          <path d="M12 8h.01"/>
+        </svg>
+        <p>
+          Pensez à mettre à jour vos favoris et marque-pages avec la nouvelle adresse <strong class="font-semibold text-slate-900">https://inclusionsociale.com</strong>.
+        </p>
+      </aside>
+
+    </article>
+  </main>
+
+  <!-- Pied de page sémantique -->
+  <footer class="w-full border-t border-slate-200 bg-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 py-6 text-center sm:text-left flex flex-col sm:flex-row items-center justify-between gap-2 text-sm text-slate-600">
+      <p>
+        © 2026 <strong class="font-semibold text-slate-800">Penser l'accessibilité</strong>. Tous droits réservés.
+      </p>
+      <p>
+        Conçu selon les bonnes pratiques d'accessibilité numérique (RGAA / WCAG).
+      </p>
+    </div>
+  </footer>
+
+  <!-- Script accessible pour copier l'URL dans le presse-papiers -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const copyBtn = document.getElementById('btn-copier');
+      const statusRegion = document.getElementById('statut-copie');
+      const targetUrl = 'https://inclusionsociale.com';
+
+      if (copyBtn && statusRegion) {
+        copyBtn.addEventListener('click', () => {
+          try {
+            // Création d'un champ temporaire pour compatibilité maximale (notamment dans les iframes)
+            const tempInput = document.createElement('input');
+            tempInput.value = targetUrl;
+            tempInput.setAttribute('readonly', '');
+            tempInput.style.position = 'absolute';
+            tempInput.style.left = '-9999px';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            
+            const success = document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            if (success) {
+              statusRegion.textContent = 'Lien copié dans le presse-papiers : https://inclusionsociale.com';
+            } else {
+              statusRegion.textContent = 'Impossible de copier automatiquement. Veuillez sélectionner le lien ci-dessus.';
+            }
+
+            // Réinitialisation douce du message après 5 secondes
+            setTimeout(() => {
+              statusRegion.textContent = '';
+            }, 5000);
+          } catch (err) {
+            statusRegion.textContent = 'Erreur lors de la copie du lien.';
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
